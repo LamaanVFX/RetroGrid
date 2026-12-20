@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "retrogrid",
+  "version": "1.1.5",
+  "name": "RetroGrid",
+  "description": "Classic video settings layout for Argentum on Minecraft 1.8.9.",
+  "environment": "client",
+  "mixins": ["retrogrid.mixins.json"],
+  "depends": {"minecraft":"1.8.9", "fabricloader":">=0.19.5", "java":">=21"},
+  "suggests": {"argentum":"1.0.3-beta.11", "sigmashaders":"*"}
+}

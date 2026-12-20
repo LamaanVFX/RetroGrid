@@ -1,0 +1,12 @@
+/build/
+/.gradle/
+/.idea/
+/.vscode/
+/deps/
+*.jar
+*.zip
+*.class
+*.iml
+.env
+.env.*
+.DS_Store

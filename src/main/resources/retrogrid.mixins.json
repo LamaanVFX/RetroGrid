@@ -1,0 +1,8 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "dev.tenshi.retrogrid.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["MinecraftMenuHook", "OptionsHook", "SingleplayerWeatherHook"],
+  "injectors": {"defaultRequire": 0}
+}
